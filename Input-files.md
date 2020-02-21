@@ -10,8 +10,8 @@
 * **spine:** sp, id, psd_area, volume, dendrite_id, does_form_synapse, with_apparatus, has_glia_nearby, spine name
 * **dendrite:** dn, id, function (0:ex,1:in), abs_node_id, name
 * **axons:** ax, id, function (0:ex,1:in), is_mylenated, abs_node_id, name
-* ae ??:
-* an ??: axon nodes? 
+* **abstract edges** ae: ?? --> snapse tree?
+* **abstract nodes** an: ?? 
 * vn ??:
 
 
