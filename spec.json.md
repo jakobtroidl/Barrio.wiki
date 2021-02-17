@@ -1,8 +1,8 @@
-### Overview of our design space
+## Design Space - Overview
 
 ***
 
-Scatterplot:
+### Scatterplot
 ```json
 {
    "name": "scatter-plot",
@@ -21,7 +21,7 @@ Scatterplot:
 
 ***
 
-Distance Tree:
+### Distance Tree
 ```json
 {
    "name": "distance-tree",
@@ -40,7 +40,7 @@ Distance Tree:
 
 ***
 
-Bar Chart
+### Bar Chart
 ```json
 {
    "name": "bar-chart",
@@ -58,7 +58,7 @@ Bar Chart
 
 ***
 
-Distance - Matrix
+### Distance - Matrix
 ```json
 {
    "name": "distance-matrix",
@@ -76,7 +76,7 @@ Distance - Matrix
 
 
 ***
-Histogram
+### Histogram
 ```json
 {
    "name": "histogram",
