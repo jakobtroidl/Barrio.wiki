@@ -9,11 +9,13 @@
    "header": "add header name here",
    "x-axis": {
      "label": "blabla",
-     "attribute": ["mito-min-distance-to-cell", "mito-volume", "mito-spine-coverage", "mito-surface-closer-than-threshold"]
+     "attribute": ["mito-min-distance-to-cell", "mito-volume", 
+                   "mito-spine-coverage", "mito-surface-closer-than-threshold"]
    },
    "y-axis": {
      "label": "blabla",
-     "attribute": ["mito-min-distance-to-cell", "mito-volume", "mito-spine-coverage", "mito-surface-closer-than-threshold"]
+     "attribute": ["mito-min-distance-to-cell", "mito-volume", 
+                   "mito-spine-coverage", "mito-surface-closer-than-threshold"]
    },
    "params": ["fixed", "adjustable"]
 }
@@ -29,7 +31,7 @@
    "x-axis": {
      "label": "blabla",
      "attribute": ["mito-synapse-distance"]
-   }
+   },
    "params": ["fixed", "adjustable"]
 }
 ```
@@ -48,7 +50,7 @@
    "y-axis": {
      "label": "blabla",
      "attribute": ["mito-synapse-distance"]
-   }
+   },
    "params": ["fixed", "adjustable"]
 }
 ```
@@ -66,7 +68,7 @@
    "x-axis": {
      "label": "blabla",
      "attribute": ["mito-synapse-distance"]
-   }
+   },
    "params": ["fixed", "adjustable"]
 }
 ```
@@ -84,14 +86,13 @@
    "x-axis": {
      "label": "blabla",
      "attribute": ["mito-cell-distance"]
-   }
+   },
    "params": ["fixed", "adjustable"]
 }
 ```
 **fixed:** number of bins in the histogram is fixed
 
 **adjustable:** number of bins in the histogram can be adjusted through a slider in the UI
-
 
 ***
 
