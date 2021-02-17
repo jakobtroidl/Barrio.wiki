@@ -9,13 +9,13 @@
    "header": "add header name here",
    "x-axis": {
      "label": "blabla",
-     "attribute": ["mito-min-distance-to-cell", "mito-volume", 
-                   "mito-spine-coverage", "mito-surface-closer-than-threshold"]
+     "attribute": [ "mito-min-distance-to-cell", "mito-volume", 
+                    "mito-spine-coverage", "mito-surface-closer-than-threshold"]
    },
    "y-axis": {
      "label": "blabla",
-     "attribute": ["mito-min-distance-to-cell", "mito-volume", 
-                   "mito-spine-coverage", "mito-surface-closer-than-threshold"]
+     "attribute": [ "mito-min-distance-to-cell", "mito-volume", 
+                    "mito-spine-coverage", "mito-surface-closer-than-threshold"]
    },
    "params": ["fixed", "adjustable"]
 }
