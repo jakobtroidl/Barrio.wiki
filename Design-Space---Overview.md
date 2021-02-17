@@ -1,4 +1,4 @@
-## Design Space - Overview
+The spec.json file allows adjusting the visualizations and settings to the individual needs of the user. Here's an overview of the design space. 
 
 ***
 
