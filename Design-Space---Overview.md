@@ -32,7 +32,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
      "label": "blabla",
      "attribute": ["mito-synapse-distance"]
    },
-   "params": ["fixed", "adjustable"]
+   "params": ["related-synapses", "surrounding-synapses"]
 }
 ```
 **fixed:** displays only synapses that belong to the mitochondrion cell
