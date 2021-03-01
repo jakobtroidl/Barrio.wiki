@@ -1,7 +1,5 @@
-# Input file format
-The input file format must be an .obj file containing triangulated meshes. 
-
-The name of each object in the .obj must follow a strict naming convention to load the dataset. 
+## Input file format
+The input file format must be an [wavefront](https://en.wikipedia.org/wiki/Wavefront_.obj_file) file containing a triangulated meshes. The name of each object in the .obj must follow a strict naming convention to load the dataset. 
 
 structure | naming convention | explanation | example
 ------------ | ------------- | ------------- | ------------
@@ -12,6 +10,9 @@ Axonal Mitochondria | Mito_AXXX_YY | mito number YY of axon XXX | Mito_A015_02
 Inhibitory Synapses | Syn_dXXXsYYaZZZbKK_I |inhibitory synapse between dendriteXXX spineYY and axonZZZ boutonKK| Syn_d023a01a054b01_I
 Excitatory Synapses | Syn_dXXXsYYaZZZbKK_E |excitatory synapse between dendriteXXX spineYY and axonZZZ boutonKK| Syn_d023a01a054b01_E
 
+### Remarks: 
+* all names are case insensitive
+* anything additional connected to the object name separated with a _ will be ignored in the names
 
 
 # Metafile (.hvgx)
