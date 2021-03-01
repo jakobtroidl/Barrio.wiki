@@ -1,5 +1,5 @@
 ## Input file format
-The input file format must be an [wavefront](https://en.wikipedia.org/wiki/Wavefront_.obj_file) file containing a triangulated meshes. The name of each object in the .obj must follow a strict naming convention to load the dataset. 
+The input file format must be an [wavefront](https://en.wikipedia.org/wiki/Wavefront_.obj_file) file containing triangulated surface meshes. The name of each object in the .obj must follow a strict naming convention to load the dataset. 
 
 structure | naming convention | explanation | example
 ------------ | ------------- | ------------- | ------------
