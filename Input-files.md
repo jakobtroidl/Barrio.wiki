@@ -3,7 +3,7 @@ The input file format must be an .obj file containing triangulated meshes.
 
 The name of each object in the .obj must follow a strict naming convention to load the dataset. 
 
-Structure | Naming convention | explanation | example
+structure | naming convention | explanation | example
 ------------ | ------------- | ------------- | ------------
 Dendrites | dendriteXXX | dendrite followed by a 3 digit number | dendrite023
 Axons | axonXXX | axon followed by a 3 digit number | axon123
