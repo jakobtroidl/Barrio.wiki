@@ -3,8 +3,15 @@ The input file format must be an .obj file containing triangulated meshes.
 
 The name of each object in the .obj must follow a strict naming convention to load the dataset. 
 
-* **Dendrites** are specified like 
->> `dendriteXXX` whereas XXX stands for 3 digits. For example `dendrite023` is a valid name.  
+Structure | Naming convention | explanation | example
+------------ | ------------- | ------------- | ------------
+Dendrites | dendriteXXX | dendrite followed by a 3 digit number | dendrite023
+Axons | axonXXX | axon followed by a 3 digit number | axon123
+Dendritic Mitochondria | Mito_DXXX_YY | Mito number YY of dendrite XXX | Mito_D001_01
+Axonal Mitochondria | Mito_AXXX_YY | Mito number YY of axon XXX | Mito_A015_02
+Inhibitory Synapses | Syn_dXXXsYYaZZZbKK_I |inhibitory synapse between dendriteXXX spineYY and axonZZZ boutonKK| Syn_d023a01a054b01_I
+Excitatory Synapses | Syn_dXXXsYYaZZZbKK_E |excitatory synapse between dendriteXXX spineYY and axonZZZ boutonKK| Syn_d023a01a054b01_E
+
 
 
 # Metafile (.hvgx)
