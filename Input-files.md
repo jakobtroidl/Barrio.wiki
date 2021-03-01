@@ -1,4 +1,4 @@
-## Input file format
+## Surface meshes
 The input file format must be an [wavefront](https://en.wikipedia.org/wiki/Wavefront_.obj_file) file containing triangulated surface meshes. The name of each object in the .obj must follow a strict naming convention to load the dataset. 
 
 structure | naming convention | explanation | example
@@ -13,6 +13,9 @@ Excitatory Synapses | Syn_dXXXsYYaZZZbKK_E |excitatory synapse between dendriteX
 ### Remarks: 
 * all names are case insensitive
 * anything additional connected to the object name separated with a _ will be ignored in the names
+
+## EM image data
+Must be specified in the .raw file format
 
 
 # Metafile (.hvgx)
