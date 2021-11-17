@@ -9,12 +9,12 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
    "header": "add header name here",
    "x-axis": {
      "label": "blabla",
-     "attribute": [ "mito-min-distance-to-cell", "mito-volume", 
+     "attribute": [ "mito-min-distance-to-cell", "structure-volume", "structure-surface-area" 
                     "mito-spine-coverage", "mito-surface-closer-than-threshold"]
    },
    "y-axis": {
      "label": "blabla",
-     "attribute": [ "mito-min-distance-to-cell", "mito-volume", 
+     "attribute": [ "mito-min-distance-to-cell", "structure-volume", "structure-surface-area" 
                     "mito-spine-coverage", "mito-surface-closer-than-threshold"]
    },
    "params": ["fixed", "adjustable"]
