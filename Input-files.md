@@ -1,3 +1,5 @@
+Barrio relies on two data files as input. First, surfaces meshes of all neuronal structures and the volume of the original imaging data.
+
 ## Surface meshes
 The input file format must be an [wavefront](https://en.wikipedia.org/wiki/Wavefront_.obj_file) file containing triangulated surface meshes. The name of each object in the .obj must follow a strict naming convention. 
 
@@ -13,9 +15,8 @@ Excitatory Synapses | Syn_AXXXSYYAZZZBKK_E |excitatory synapse between DendriteX
 ### Remarks: 
 * all names are case insensitive
 * anything additional connected to the object name separated with a _ will be ignored in the names
+* if meshes are exported as .obj files with blender, make sure that **only** these export options are set: `Forward: X`, `Up: -Z`,
+`Apply Modifiers`, `Include Edges`, `Triangulate Faces`, `Objects as OBJ Objects`.
 
 ## Image data (EM or light microscopy)
-Must be specified in the .raw file format. Use [ImageJ](https://imagej.nih.gov/ij/) to convert a stack of (.png, .tiff) images into a .raw volume. 
-
-
-
+Must be specified in the .raw file format. Use [ImageJ](https://imagej.nih.gov/ij/) to convert a stack of (.png, .tiff) images into a .raw volume.
