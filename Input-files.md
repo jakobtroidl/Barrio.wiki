@@ -15,7 +15,7 @@ Excitatory Synapses | Syn_dXXXsYYaZZZbKK_E |excitatory synapse between dendriteX
 * anything additional connected to the object name separated with a _ will be ignored in the names
 
 ## Image data (EM or light microscopy)
-Must be specified in the .raw file format
+Must be specified in the .raw file format. Use [ImageJ](https://imagej.nih.gov/ij/) to convert a stack of (.png, .tiff) images into a .raw volume. 
 
 
 
