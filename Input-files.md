@@ -14,7 +14,7 @@ Excitatory Synapses | Syn_dXXXsYYaZZZbKK_E |excitatory synapse between dendriteX
 * all names are case insensitive
 * anything additional connected to the object name separated with a _ will be ignored in the names
 
-## EM image data
+## Image data (EM or light microscopy)
 Must be specified in the .raw file format
 
 
