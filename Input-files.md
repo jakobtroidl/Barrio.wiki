@@ -1,4 +1,4 @@
-Barrio relies on two data files as input. First, surfaces meshes of all neuronal structures and the volume of the original imaging data.
+Barrio relies on two data files as input. The surfaces meshes of all neuronal structures and the volume of the original imaging data.
 
 ## Surface meshes
 The input file format must be an [wavefront](https://en.wikipedia.org/wiki/Wavefront_.obj_file) file containing triangulated surface meshes. The name of each object in the .obj must follow a strict naming convention. 
