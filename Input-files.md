@@ -3,8 +3,8 @@ The input file format must be an [wavefront](https://en.wikipedia.org/wiki/Wavef
 
 structure | naming convention | explanation | example
 ------------ | ------------- | ------------- | ------------
-Dendrites | dendriteXXX | dendrite followed by a 3 digit number | dendrite023
-Axons | axonXXX | axon followed by a 3 digit number | axon123
+Dendrites | DendriteXXX | dendrite followed by a 3 digit number | Dendrite023
+Axons | AxonXXX | axon followed by a 3 digit number | Axon123
 Dendritic Mitochondria | Mito_DXXX_YY | mito number YY of dendrite XXX | Mito_D001_01
 Axonal Mitochondria | Mito_AXXX_YY | mito number YY of axon XXX | Mito_A015_02
 Inhibitory Synapses | Syn_dXXXsYYaZZZbKK_I |inhibitory synapse between dendriteXXX spineYY and axonZZZ boutonKK| Syn_d023s01a054b01_I
