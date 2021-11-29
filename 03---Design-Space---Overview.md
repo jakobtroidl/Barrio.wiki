@@ -125,6 +125,9 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
    "target_type": "mitochondria"
 }
 ```
+### Example 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="500"/>
+
 ***
 
 ### Dendrite Abstraction 2
@@ -134,6 +137,8 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
    "target_type": "mitochondria"
 }
 ```
+### Example 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-2.png" alt="drawing" width="500"/>
 ***
 
 
