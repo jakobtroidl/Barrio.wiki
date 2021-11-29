@@ -22,6 +22,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 ```
 
 ### Example 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/scatterplot.png" alt="drawing" width="800"/>
 
 ***
 
@@ -97,6 +98,9 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 **adjustable:** number of bins in the histogram can be adjusted through a slider in the UI
 
+### Example 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/histogram.png" alt="drawing" width="500"/>
+
 ***
 
 ### Violin Plot
@@ -108,6 +112,9 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
    "normalized": [true, false]
 }
 ```
+
+### Example 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/violin-plot.png" alt="drawing" width="800"/>
 ***
 
 
