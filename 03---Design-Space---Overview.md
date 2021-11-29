@@ -42,6 +42,10 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 **adjustable:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
 
+### Example 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-tree.png" alt="drawing" width="800"/>
+
+
 
 ***
 
@@ -61,6 +65,10 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 **adjustable:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
 
+### Example 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/barchart.png" alt="drawing" width="800"/>
+
+
 ***
 
 ### Distance - Matrix
@@ -78,6 +86,10 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 **fixed:** displays only synapses that belong to the mitochondrion cell
 
 **adjustable:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
+
+### Example 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-matrix.png" alt="drawing" width="800"/>
+
 
 
 ***
