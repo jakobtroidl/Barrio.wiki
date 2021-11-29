@@ -6,3 +6,9 @@ uic -o .\ui_mainwindow.h .\mainwindow.ui
 
 ### QTWebEngineView crashes when clicking on a mitochondrion
 Check it this [post](https://stackoverflow.com/questions/35354581/qwebengineview-crashes-on-load-or-page-method).
+
+### How can I debug the D3 analysis views in the browser
+Run Barrio in Debug mode and you can access the DOM in your browser via
+```
+http://localhost:23654/
+```
