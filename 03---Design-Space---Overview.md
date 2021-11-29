@@ -21,6 +21,8 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 }
 ```
 
+### Example 
+
 ***
 
 ### Distance Tree
