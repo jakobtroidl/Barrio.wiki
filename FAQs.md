@@ -3,6 +3,7 @@ Navigate to the `src` folder and type
 ```
 uic -o .\ui_mainwindow.h .\mainwindow.ui
 ```
+This will change the ui_mainwindow.h file automatically and your UI changes should now be visible when you start the program.
 
 ### QTWebEngineView crashes when clicking on a mitochondrion
 Check it this [post](https://stackoverflow.com/questions/35354581/qwebengineview-crashes-on-load-or-page-method).
