@@ -78,23 +78,6 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 
 ***
-### Histogram
-```json
-{
-   "name": "histogram",
-   "header": "add header name here",
-   "x-axis": {
-     "label": "blabla",
-     "attribute": ["mito-cell-distance"]
-   },
-   "params": ["fixed", "adjustable"]
-}
-```
-**fixed:** number of bins in the histogram is fixed
-
-**adjustable:** number of bins in the histogram can be adjusted through a slider in the UI
-
-***
 
 ### Histogram
 ```json
