@@ -97,16 +97,13 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 ***
 
-### Violin Plot (TODO)
+### Violin Plot
 ```json
 {
-   "name": "histogram",
-   "header": "add header name here",
-   "x-axis": {
-     "label": "blabla",
-     "attribute": ["mito-cell-distance"]
-   },
-   "params": ["fixed", "adjustable"]
+   "name": "violin-plot",
+   "target_type": "mitochondria",
+   "bins": "distance-to-cell-membrane",
+   "normalized": [true, false]
 }
 ```
 **fixed:** number of bins in the histogram is fixed
