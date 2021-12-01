@@ -2,7 +2,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 ***
 
-### Scatterplot
+### Scatterplot: High Cardinality
 ```json
 {
    "name": "scatter-plot",
@@ -26,7 +26,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 ***
 
-### Distance Tree
+### Distance Tree: Low Cardinality
 ```json
 {
    "name": "distance-tree",
@@ -49,7 +49,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 ***
 
-### Bar Chart
+### Bar Chart: Medium Cardinality
 ```json
 {
    "name": "bar-chart",
@@ -71,7 +71,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 ***
 
-### Distance - Matrix
+### Distance - Matrix: High Cardinality
 ```json
 {
    "name": "distance-matrix",
@@ -94,7 +94,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 ***
 
-### Histogram
+### Histogram: Low Cardinality
 ```json
 {
    "name": "histogram",
@@ -115,7 +115,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 ***
 
-### Violin Plot
+### Violin Plot: Medium Cardinality
 ```json
 {
    "name": "violin-plot",
@@ -130,7 +130,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 ***
 
 
-### Dendrite Abstraction 1
+### Dendrite Abstraction 1: Low Cardinality
 ```json
 {
    "name": "dendrite-abstraction-1",
@@ -142,7 +142,7 @@ The spec.json file allows adjusting the visualizations and settings to the indiv
 
 ***
 
-### Dendrite Abstraction 2
+### Dendrite Abstraction 2: Medium Cardinality
 ```json
 {
    "name": "dendrite-abstraction-2",
