@@ -4,14 +4,14 @@ Here we summarize the visualizations that are currently available. The table lis
 
 | Visualization              | Cardinality    | Description | Preview          |
 | ------------------------   | -------------- | ----------- | ------------- |
-| [Distance Tree](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#distance-tree-low-cardinality)                       | Low            | The distance tree visualization is used for showing distances between hierarchically organized structures.                                                          | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-tree.png" alt="drawing" width="70"/>              |
-| [Dendrite Abstraction 1](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#dendrite-abstraction-1-low-cardinality)     | Low            | The dendrite abstraction level 1 shows a detailed visual abstraction of a dendrite, its mitochondria, and its spines.                                               | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="70"/>     |
-| [Histogram](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#histogram-low-cardinality)                               | Low            | A histogram is suited for the detailed visualization of distributions.                                                                                              | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/histogram.png" alt="drawing" width="70"/>                  |
-| [(Grouped) Bar Chart](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#bar-chart-medium-cardinality)                  | Medium         | A grouped bar chart is an efficient way to compare many objects with a single quantitative value organized into groups.                                             | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/barchart.png" alt="drawing" width="70"/>                   |
-| [Viloin Plot](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#violin-plot-medium-cardinality)                        | Medium         | A set of juxtaposed violin plots provides detailed and space-efficient visualization and comparison of distributions.                                               | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/violin-plot.png" alt="drawing" width="70"/>                |
-| [Dendrite Abstraction 2](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#dendrite-abstraction-2-medium-cardinality)  | Medium         | The dendrite abstraction level 2 shows a compact abstraction of dendrites, their mitochondria, and spines. It is especially well suited for comparing dendrites.    | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-2.png" alt="drawing" width="70"/>     |
-| [Scatterplot](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#scatterplot-high-cardinality)                          | High           | Scatterplots are a scalable method to visualize two quantitative values of many objects.                                                                            | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/scatterplot.png" alt="drawing" width="70"/>                |
-| [Distance Matrix](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#distance---matrix-high-cardinality)                | High           | The distance matrix helps to quickly compare a quantitative value of many objects in relation to two properties (x, y position in the matrix).                      | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-matrix.png" alt="drawing" width="70"/>            |
+| [Distance Tree](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#distance-tree-visualization)                       | Low            | The distance tree visualization is used for showing distances between hierarchically organized structures.                                                          | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-tree.png" alt="drawing" width="70"/>              |
+| [Dendrite Abstraction 1](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#dendrite-abstraction-1-visualization)     | Low            | The dendrite abstraction level 1 shows a detailed visual abstraction of a dendrite, its mitochondria, and its spines.                                               | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="70"/>     |
+| [Histogram](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#histogram-visualization)                               | Low            | A histogram is suited for the detailed visualization of distributions.                                                                                              | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/histogram.png" alt="drawing" width="70"/>                  |
+| [(Grouped) Bar Chart](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#bar-chart-visualization)                     | Medium         | A grouped bar chart is an efficient way to compare many objects with a single quantitative value organized into groups.                                             | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/barchart.png" alt="drawing" width="70"/>                   |
+| [Viloin Plot](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#violin-plot-visualization)                           | Medium         | A set of juxtaposed violin plots provides detailed and space-efficient visualization and comparison of distributions.                                               | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/violin-plot.png" alt="drawing" width="70"/>                |
+| [Dendrite Abstraction 2](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#dendrite-abstraction-2-visualization)     | Medium         | The dendrite abstraction level 2 shows a compact abstraction of dendrites, their mitochondria, and spines. It is especially well suited for comparing dendrites.    | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-2.png" alt="drawing" width="70"/>     |
+| [Scatterplot](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#scatterplot-visualization)                           | High           | Scatterplots are a scalable method to visualize two quantitative values of many objects.                                                                            | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/scatterplot.png" alt="drawing" width="70"/>                |
+| [Distance Matrix](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#distance---matrix-visualization)                 | High           | The distance matrix helps to quickly compare a quantitative value of many objects in relation to two properties (x, y position in the matrix).                      | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-matrix.png" alt="drawing" width="70"/>            |
 
 ***
 
@@ -43,7 +43,9 @@ Here we summarize the visualizations that are currently available. The table lis
 
 ***
 
-### Dendrite Abstraction 1: Low Cardinality
+### Dendrite Abstraction 1 Visualization
+
+: Low Cardinality
 ```json
 {
    "name": "dendrite-abstraction-1",
@@ -55,7 +57,8 @@ Here we summarize the visualizations that are currently available. The table lis
 
 ***
 
-### Histogram: Low Cardinality
+### Histogram Visualization
+Low Cardinality
 ```json
 {
    "name": "histogram",
@@ -76,7 +79,8 @@ Here we summarize the visualizations that are currently available. The table lis
 
 ***
 
-### Bar Chart: Medium Cardinality
+### Bar Chart Visualization 
+Medium Cardinality
 ```json
 {
    "name": "bar-chart",
@@ -98,7 +102,8 @@ Here we summarize the visualizations that are currently available. The table lis
 
 ***
 
-### Violin Plot: Medium Cardinality
+### Violin Plot Visualization
+: Medium Cardinality
 ```json
 {
    "name": "violin-plot",
@@ -117,7 +122,8 @@ Here we summarize the visualizations that are currently available. The table lis
 
 
 
-### Dendrite Abstraction 2: Medium Cardinality
+### Dendrite Abstraction 2 Visualization
+Medium Cardinality
 ```json
 {
    "name": "dendrite-abstraction-2",
@@ -128,7 +134,9 @@ Here we summarize the visualizations that are currently available. The table lis
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-2.png" alt="drawing" width="500"/>
 ***
 
-### Scatterplot: High Cardinality
+### Scatterplot Visualization 
+
+High Cardinality
 ```json
 {
    "name": "scatter-plot",
@@ -154,7 +162,9 @@ Here we summarize the visualizations that are currently available. The table lis
 
 
 
-### Distance - Matrix: High Cardinality
+### Distance Matrix Visualization
+
+High Cardinality
 ```json
 {
    "name": "distance-matrix",
