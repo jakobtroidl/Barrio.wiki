@@ -1,6 +1,6 @@
 
 ### Overview 
-Here we summarize the visualizations that are currently available. The table lists each visualization method, its comparison cardinality (low, medium high), and a short description. 
+Here we summarize the visualizations that are currently available. The table lists each visualization method, its comparison cardinality (low, medium, high), and a short description. 
 
 | Visualization              | Cardinality    | Description | Preview          |
 | ------------------------   | -------------- | ----------- | ------------- |
@@ -15,21 +15,28 @@ Here we summarize the visualizations that are currently available. The table lis
 
 ***
 
-### Distance Tree: Low Cardinality
+### Distance Tree Visualization
+
+* **Best use**: Visualizing and comparing a low number of spatial neighborhoods where objects have an hierarchical order.
+* **Comparison use**: For low cardinality comparison (comparing a low number of structures).
+* **Required data**: Quantitative attributes for distances between two or more objects.
+
 ```json
 {
    "name": "distance-tree",
    "header": "add header name here",
    "x-axis": {
-     "label": "blabla",
+     "label": "add label here",
      "attribute": ["mito-synapse-distance"]
    },
    "params": ["related-synapses", "surrounding-synapses"]
 }
 ```
-**fixed:** displays only synapses that belong to the mitochondrion cell
 
-**adjustable:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
+#### Parameters
+* **mito-synapse-distance**: maps distances between a mitochondrion and synapses onto the distance tree visualization. The **related-synapses** and the **surrounding-synapses** parameters determine which synapses are taken into account. 
+* **related-synapses:** displays only synapses that belong to the mitochondrion cells.
+* **surrounding-synapses:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
 
 ### Example 
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-tree.png" alt="drawing" width="500"/>
