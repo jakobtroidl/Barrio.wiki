@@ -5,7 +5,7 @@ The ADF file allows adjusting the visualizations and settings to the individual 
 
 | Visualization              | Cardinality    | Description | Link          |
 | ------------------------   | -------------- | ----------- | ------------- |
-| [Distance Tree](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations/_edit#distance-tree-low-cardinality)              | Low            |             | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="70"/>              |
+| [Distance Tree](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#distance-tree-low-cardinality)              | Low            |             | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="70"/>              |
 | [Dendrite Abstraction 1](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#dendrite-abstraction-1-low-cardinality)     | Low            |             |               |
 | [Histogram](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#histogram-low-cardinality)                  | Low            |             |               |
 | [Bar Chart](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#bar-chart-medium-cardinality)                  | Medium         |             |               |
