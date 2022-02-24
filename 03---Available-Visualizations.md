@@ -34,11 +34,11 @@ Here we summarize the visualizations that are currently available. The table lis
 ```
 
 #### Parameters
-* **mito-synapse-distance**: maps distances between a mitochondrion and synapses onto the distance tree visualization. The **related-synapses** and the **surrounding-synapses** parameters determine which synapses are taken into account. 
+* **mito-synapse-distance**: maps distances between a mitochondrion and synapses onto the distance tree visualization. The *related-synapses* and the *surrounding-synapses* parameters determine which synapses are taken into account. 
 * **related-synapses:** displays only synapses that belong to the mitochondrion cells.
 * **surrounding-synapses:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
 
-### Example 
+#### Example 
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-tree.png" alt="drawing" width="500"/>
 
 ***
