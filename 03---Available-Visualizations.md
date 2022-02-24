@@ -1,4 +1,15 @@
-The spec.json file allows adjusting the visualizations and settings to the individual needs of the user. Here's an overview of the design space. 
+The ADF file allows adjusting the visualizations and settings to the individual needs of the user.
+
+***
+### Overview 
+
+| Visualization | Cardinality     | Description | Link          |
+| -----------   | -----------     | ----------- | ------------- |
+| Scatterplot        | Title           |             |               |
+| Distance Tree     | Text            |             |               |
+| Distance Tree     | Text            |             |               |
+| Distance Tree     | Text            |             |               |
+| Distance Tree     | Text            |             |               |
 
 ***
 
