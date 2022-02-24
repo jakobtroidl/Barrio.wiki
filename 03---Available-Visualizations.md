@@ -5,14 +5,14 @@ The ADF file allows adjusting the visualizations and settings to the individual 
 
 | Visualization              | Cardinality    | Description | Link          |
 | ------------------------   | -------------- | ----------- | ------------- |
-| Distance Tree              | Low            |             | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="70"/>              |
-| Dendrite Abstraction 1     | Low            |             |               |
-| Histogram                  | Low            |             |               |
-| Bar Chart                  | Medium         |             |               |
-| Viloin Plot                | Medium         |             |               |
-| Dendrite Abstraction 2     | Medium         |             |               |
-| Scatterplot                | High           |             |               |
-| Distance Matrix            | High           |             |               |
+| [Distance Tree](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations/_edit#distance-tree-low-cardinality)              | Low            |             | <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="70"/>              |
+| [Dendrite Abstraction 1](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#dendrite-abstraction-1-low-cardinality)     | Low            |             |               |
+| [Histogram](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#histogram-low-cardinality)                  | Low            |             |               |
+| [Bar Chart](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#bar-chart-medium-cardinality)                  | Medium         |             |               |
+| [Viloin Plot](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#violin-plot-medium-cardinality)                | Medium         |             |               |
+| [Dendrite Abstraction 2](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#dendrite-abstraction-2-medium-cardinality)     | Medium         |             |               |
+| [Scatterplot](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#scatterplot-high-cardinality)                | High           |             |               |
+| [Distance Matrix](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations#distance---matrix-high-cardinality)            | High           |             |               |
 
 ***
 
