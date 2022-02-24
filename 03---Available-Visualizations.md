@@ -1,6 +1,7 @@
 
-### Overview 
-Here we summarize the visualizations that are currently available. The table lists each visualization method, its comparison cardinality (low, medium, high), and a short description. 
+### Overview
+
+Here we summarize the visualizations that are currently available. The table lists each visualization method, its comparison cardinality (low, medium, high), and a short description.
 
 | Visualization              | Cardinality    | Description | Preview          |
 | ------------------------   | -------------- | ----------- | ------------- |
@@ -17,10 +18,6 @@ Here we summarize the visualizations that are currently available. The table lis
 
 ### Distance Tree Visualization
 
-* **Best use**: Visualizing and comparing a low number of spatial neighborhoods where objects have an hierarchical order.
-* **Comparison use**: For low cardinality comparison (comparing a low number of structures).
-* **Required data**: Quantitative attributes for distances between two or more objects.
-
 ```json
 {
    "name": "distance-tree",
@@ -34,25 +31,30 @@ Here we summarize the visualizations that are currently available. The table lis
 ```
 
 #### Parameters
+
 * **mito-synapse-distance**: maps distances between a mitochondrion and synapses onto the distance tree visualization. The *related-synapses* and the *surrounding-synapses* parameters determine which synapses are taken into account. 
 * **related-synapses:** displays only synapses that belong to the mitochondrion cells.
 * **surrounding-synapses:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
 
-#### Example 
+#### Example
+
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-tree.png" alt="drawing" width="500"/>
 
 ***
 
 ### Dendrite Abstraction 1 Visualization
 
-: Low Cardinality
+* **Best use**: Visualizing and comparing a low number of dendrites and the relation of mitochondria with their dendritic spines.
+* **Comparison use**: For low cardinality comparison (comparing a low number of structures).
+* **Required data**: Segmented dendritic spines and quantitative information about the dendrites, mitochondria and spines. An example can be found [here](https://github.com/jakobtroidl/Barrio/blob/master/data/skeletons.json).
+
 ```json
 {
    "name": "dendrite-abstraction-1",
    "target_type": "mitochondria"
 }
 ```
-### Example 
+#### Example 
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="500"/>
 
 ***
