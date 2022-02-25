@@ -1,4 +1,3 @@
-
 ### Overview
 
 Here we summarize the visualizations that are currently available. The table lists each visualization method, its comparison cardinality (low, medium, high), and a short description.
@@ -53,35 +52,49 @@ Here we summarize the visualizations that are currently available. The table lis
    "name": "dendrite-abstraction-1",
 }
 ```
+
 #### Example 
+
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-1.png" alt="drawing" width="500"/>
 
 ***
 
 ### Histogram Visualization
+
+* **Best use**: Visualizing and comparing a low number of distance distributions.
+* **Comparison use**: For low cardinality comparison (comparing a low number of structures).
+* **Required data**: a distribution of values (e.g. distances)
+
 Low Cardinality
+
 ```json
 {
    "name": "histogram",
    "header": "add header name here",
    "x-axis": {
-     "label": "blabla",
+     "label": "add a label name here",
      "attribute": ["mito-cell-distance"]
    },
    "params": ["fixed", "adjustable"]
 }
 ```
-**fixed:** number of bins in the histogram is fixed
 
-**adjustable:** number of bins in the histogram can be adjusted through a slider in the UI
+#### Parameters
 
-### Example 
+* **mito-cell-distance**: The distances between the mitochondrions surface and the cell membrane are mapped to the histogram visualization.
+* **fixed:** The number of bins in the histogram is fixed.
+* **adjustable:** The number of bins in the histogram can be adjusted through a slider in the UI.
+
+#### Example 
+
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/histogram.png" alt="drawing" width="500"/>
 
 ***
 
-### Bar Chart Visualization 
+### Bar Chart Visualization
+
 Medium Cardinality
+
 ```json
 {
    "name": "bar-chart",
@@ -93,18 +106,21 @@ Medium Cardinality
    "params": ["fixed", "adjustable"]
 }
 ```
+
 **fixed:** displays only synapses that belong to the mitochondrion cell
 
 **adjustable:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
 
 ### Example 
-<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/barchart.png" alt="drawing" width="600"/>
 
+<img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/barchart.png" alt="drawing" width="600"/>
 
 ***
 
 ### Violin Plot Visualization
+
 : Medium Cardinality
+
 ```json
 {
    "name": "violin-plot",
@@ -115,29 +131,31 @@ Medium Cardinality
 ```
 
 ### Example 
+
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/violin-plot.png" alt="drawing" width="800"/>
 
 ***
 
-
-
-
-
 ### Dendrite Abstraction 2 Visualization
+
 Medium Cardinality
+
 ```json
 {
    "name": "dendrite-abstraction-2",
    "target_type": "mitochondria"
 }
 ```
+
 ### Example 
+
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-2.png" alt="drawing" width="500"/>
 ***
 
 ### Scatterplot Visualization 
 
 High Cardinality
+
 ```json
 {
    "name": "scatter-plot",
@@ -157,15 +175,15 @@ High Cardinality
 ```
 
 ### Example 
+
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/scatterplot.png" alt="drawing" width="800"/>
 
 ***
 
-
-
 ### Distance Matrix Visualization
 
 High Cardinality
+
 ```json
 {
    "name": "distance-matrix",
@@ -177,15 +195,13 @@ High Cardinality
    "params": ["fixed", "adjustable"]
 }
 ```
+
 **fixed:** displays only synapses that belong to the mitochondrion cell
 
 **adjustable:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
 
 ### Example 
+
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/distance-matrix.png" alt="drawing" width="800"/>
 
-
-
 ***
-
-
