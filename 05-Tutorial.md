@@ -5,7 +5,7 @@
 
 
 
-## Lets go
+## Let's go
 In this tutorial, we describe how to set up a very simple analysis scenario, including one scenario subtasks and its three different cardinality visualizations. 
 
 
