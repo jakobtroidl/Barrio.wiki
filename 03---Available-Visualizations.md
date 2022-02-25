@@ -17,6 +17,10 @@ Here we summarize the visualizations that are currently available. The table lis
 
 ### Distance Tree Visualization
 
+* **Best use**: Visualizing and comparing a low number of hierarchically ordered objects and their distances.
+* **Comparison use**: For low cardinality comparison (comparing a low number of structures).
+* **Required data**: A hierarchal structure and quantitative values describing the hierarchy. 
+
 ```json
 {
    "name": "distance-tree",
