@@ -4,8 +4,8 @@ Here, we give an example of an ADF annotated with comments to better understand 
 ```javascript
 [
   {
-    "scenario": "Mitochondria Analysis",  // a analysis scenario is a high level research question. Here you the name is specified. 
-    "datasets": ["mouse_3"],  // which data sets are analyzed
+    "scenario": "Mitochondria Analysis",  // an analysis scenario is a high level research question. Here you the name is specified. 
+    "datasets": ["mouse_3"],  // which data sets are used
     "scenario_subtasks": [ // A scenario subtask is a specific analysis step towards an analysis scenario. 
                            // A analysis scenario can be compromised of many scenario subtasks
       {
