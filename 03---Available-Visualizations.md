@@ -128,7 +128,6 @@ Here we summarize the visualizations that are currently available. The table lis
 ```json
 {
    "name": "violin-plot",
-   "target_type": "mitochondria",
    "bins": "distance-to-cell-membrane",
    "normalized": [true, false]
 }
@@ -159,31 +158,43 @@ Here we summarize the visualizations that are currently available. The table lis
 #### Example 
 
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-2.png" alt="drawing" width="500"/>
+
 ***
 
 ### Scatterplot Visualization
 
-High Cardinality
+* **Best use**: Visualizing and comparing a high number of neighborhoods characterized through two quantitative attributes.
+* **Comparison use**: For high cardinality comparison (comparing a high number of structures).
+* **Required data**: At least two quantitative attributes per neighborhood and a optional third one to map to the dot color.
 
 ```json
 {
    "name": "scatter-plot",
    "header": "add header name here",
    "x-axis": {
-     "label": "blabla",
+     "label": "add a label here",
      "attribute": [ "mito-min-distance-to-cell", "syn-volume", "syn-surface-area", "mito-volume", "mito-surface-area", "syn-close-mitos",
                     "mito-spine-coverage", "mito-surface-closer-than-threshold"]
    },
    "y-axis": {
-     "label": "blabla",
+     "label": "add a label here",
      "attribute": [ "mito-min-distance-to-cell", "syn-volume", "syn-surface-area", "mito-volume", "mito-surface-area", "syn-close-mitos",
                     "mito-spine-coverage", "mito-surface-closer-than-threshold"]
-   },
-   "params": ["fixed", "adjustable"]
+   }
 }
 ```
 
-### Example 
+#### Parameters
+* **mito-min-distance-to-cell**: Minimal distance of mitochondrion to cell membrane. 
+*  **syn-volume**: Volume of the synaptic cleft.
+*  **syn-surface-area**: Surface area of the pre- and postsynaptic axon / dendritic parts.
+*  **mito-volume**: Volume of a mitochondrion.
+*  **mito-surface-area**: Surface area of a mitochondrion.
+*  **syn-close-mitos**: Number of close mitochondria to a specific synapse. Needs additional threshold as parameter. See example [here](https://github.com/jakobtroidl/Barrio/blob/master/adf.json).
+*  **mito-spine-coverage**: Number of spines covered by a specific mitochondrion.
+*  **mito-surface-closer-than-threshold**: The percentage of a mitochondrions surface that is closer than a specific threhold to the cell membrane. Needs additional threshold as parameter. See example [here](https://github.com/jakobtroidl/Barrio/blob/master/adf.json).
+
+#### Example 
 
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/scatterplot.png" alt="drawing" width="800"/>
 
