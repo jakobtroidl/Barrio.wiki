@@ -51,7 +51,6 @@ Here we summarize the visualizations that are currently available. The table lis
 ```json
 {
    "name": "dendrite-abstraction-1",
-   "target_type": "mitochondria"
 }
 ```
 #### Example 
