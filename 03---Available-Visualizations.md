@@ -1,6 +1,6 @@
 ### Overview
 
-Here we summarize the visualizations that are currently available. The table lists each visualization method, its comparison cardinality (low, medium, high), and a short description.
+Here we summarize the visualizations that are currently available. The table lists each visualization method, its comparison cardinality (low, medium, high), and a short description. An example of how these visualization can be combined to an analysis definition file can be found [here](https://github.com/jakobtroidl/Barrio/blob/master/adf.json).
 
 | Visualization              | Cardinality    | Description | Preview          |
 | ------------------------   | -------------- | ----------- | ------------- |
