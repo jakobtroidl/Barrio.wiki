@@ -5,6 +5,7 @@ Welcome to the Barrio wiki!
 [Input Files](https://github.com/jakobtroidl/Barrio/wiki/02---Input-files) \
 [Available Visualizations](https://github.com/jakobtroidl/Barrio/wiki/03---Available-Visualizations) \
 [Annotated ADF](https://github.com/jakobtroidl/Barrio/wiki/04-Annotanted-ADF) \
-[FAQ](https://github.com/jakobtroidl/Barrio/wiki/05---FAQs) \
+[Tutorial](https://github.com/jakobtroidl/Barrio/wiki/05-Tutorial) \
+[FAQ](https://github.com/jakobtroidl/Barrio/wiki/06---FAQs) \
 [Example ADF](https://github.com/jakobtroidl/Barrio/blob/master/adf.json)
 
