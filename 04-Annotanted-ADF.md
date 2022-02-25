@@ -1,5 +1,5 @@
 ### Annotated ADF
-Here, we give an example of an ADF annotated with comments to better understand the structure. 
+Here, we give an example of an ADF annotated with comments to understand the structure better. 
 
 ```javascript
 [
