@@ -33,7 +33,7 @@ Here we summarize the visualizations that are currently available. The table lis
 
 * **mito-synapse-distance**: maps distances between a mitochondrion and synapses onto the distance tree visualization. The *related-synapses* and the *surrounding-synapses* parameters determine which synapses are taken into account. 
 * **related-synapses:** displays only synapses that belong to the mitochondrion cells.
-* **surrounding-synapses:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
+* **surrounding-synapses:** synapses that not belong to the mitochondrions cell are also taken into account. The threshold distance is adjustable using a slider.
 
 #### Example
 
@@ -63,13 +63,11 @@ Here we summarize the visualizations that are currently available. The table lis
 
 * **Best use**: Visualizing and comparing a low number of distance distributions.
 * **Comparison use**: For low cardinality comparison (comparing a low number of structures).
-* **Required data**: a distribution of values (e.g. distances)
-
-Low Cardinality
+* **Required data**: A distribution of values (e.g. distances).
 
 ```json
 {
-   "name": "histogram",
+   "name": "cummulative-histogram",
    "header": "add header name here",
    "x-axis": {
      "label": "add a label name here",
@@ -93,25 +91,29 @@ Low Cardinality
 
 ### Bar Chart Visualization
 
-Medium Cardinality
+* **Best use**: Visualizing and comparing a low number of distance distributions.
+* **Comparison use**: For medium cardinality comparison (comparing a medium number of structures).
+* **Required data**: A distribution of values (e.g. distances).
 
 ```json
 {
-   "name": "bar-chart",
+   "name": "grouped-bar-chart",
    "header": "add header name here",
    "y-axis": {
-     "label": "blabla",
+     "label": "add a label here",
      "attribute": ["mito-synapse-distance"]
    },
    "params": ["fixed", "adjustable"]
 }
 ```
 
-**fixed:** displays only synapses that belong to the mitochondrion cell
+#### Parameters
 
-**adjustable:** synapses that not belong to the mitochondrions cell are also taken into account. A threshold distance is adjustable using a slider
+* **mito-synapse-distance**: map the distances between mitochondria and surrounding synapses to the bar chart.
+* **fixed:** displays only synapses that belong to the mitochondrion cell
+* **adjustable:** synapses that not belong to the mitochondrions cell are also taken into account. The threshold distance is adjustable using a slider.
 
-### Example 
+#### Example 
 
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/barchart.png" alt="drawing" width="600"/>
 
@@ -119,7 +121,9 @@ Medium Cardinality
 
 ### Violin Plot Visualization
 
-: Medium Cardinality
+* **Best use**: Visualizing and comparing a medium number of distance distributions. More space efficient that the histogram. 
+* **Comparison use**: For medium cardinality comparison (comparing a medium number of structures).
+* **Required data**: A distribution of values (e.g. distances).
 
 ```json
 {
@@ -130,7 +134,11 @@ Medium Cardinality
 }
 ```
 
-### Example 
+#### Parameters
+
+* **normalized**: If true the area of all juxtaposed violins is the same, if false then the area of the violin scales with the size of the structure (e.g., the mitochondrion).
+
+#### Example 
 
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/violin-plot.png" alt="drawing" width="800"/>
 
@@ -138,21 +146,22 @@ Medium Cardinality
 
 ### Dendrite Abstraction 2 Visualization
 
-Medium Cardinality
+* **Best use**: Visualizing and comparing a medium number of dendrites, their mitochondria and spines.
+* **Comparison use**: For medium cardinality comparison (comparing a medium number of structures).
+* **Required data**: Segmented dendritic spines and quantitative information about the dendrites, mitochondria and spines. An example can be found [here](https://github.com/jakobtroidl/Barrio/blob/master/data/skeletons.json).
 
 ```json
 {
    "name": "dendrite-abstraction-2",
-   "target_type": "mitochondria"
 }
 ```
 
-### Example 
+#### Example 
 
 <img src="https://github.com/jakobtroidl/Barrio/blob/master/doc/images/dendrite-abstraction-2.png" alt="drawing" width="500"/>
 ***
 
-### Scatterplot Visualization 
+### Scatterplot Visualization
 
 High Cardinality
 
